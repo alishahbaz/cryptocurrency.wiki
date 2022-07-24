@@ -23,5 +23,10 @@ Cryptography: has `two types of primitives `
 
 
 ### 1. Hash Function
-  It's an algorithm, it takes one input/data and produces an output called a fingerprint - a fingerprint is a unique string.
+       It's an algorithm, it takes one input/data and produces an output called a fingerprint - a fingerprint is a unique identifier string.
+       y = H(x)
+       output
+       hash
+       Input
+
 
