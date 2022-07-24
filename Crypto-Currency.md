@@ -13,7 +13,7 @@ Cryptography: has `two types of primitives `
   same as when Alice sent it.
   Alice's computer didn't change it or maybe it's going across the internet so there's a bunch of routers or different middleboxes that 
   touch this data they have the potential to change the data and so Bob wants to know that this data was unmodified
-  
+  -
   In particular, it's not going to prevent the data from being modified but it will he'll be able to detect it.
   so when he sees the data and it hasn't been modified he'll be able to know it and if it has been modified he will be able to detect that 
   it's been modified.
