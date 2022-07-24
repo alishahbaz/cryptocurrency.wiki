@@ -42,7 +42,11 @@ The hash function is deterministic
    -  Same input will result in the same output.
    -  Input of the hash function can be of any size
    -  Large data can have a smaller and unique output when passed through HASH.
-   -  SHA256 - 256 represents output size. 256 bits output
+   -  SHA256 - 256 represents output size. 256 bits output. vice versa.
+
+Linux Application
+   -  shasum -a 256 'filename' 
+   -  hash output is represented in HEX
 
 
 
