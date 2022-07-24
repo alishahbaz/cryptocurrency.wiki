@@ -26,8 +26,17 @@ Cryptography: has `two types of primitives `
     It's an algorithm, it takes one input/data and produces an output called a fingerprint.
     a fingerprint is a unique identifier/string.
     y = H(x)
-    output = y
-    hash = Hash function
-    Input = x , pre-image
+        output = y
+        hash = Hash function
+        input = x , pre-image
+   a hash function is not secret, it's a publically defined algorithm.
+   - MD4 MD5 -- not secure anymore  
+   - SHA1 - is not secure anymore, flaws were found recently.
+   - SHA2 - Secure > SHA256(bitcoin uses it) , SHA512
+   - SHA3 - New 
+   - RipeMD - 160 Bitcoin
+  a has function is deterministic
+   -
+
 
 
