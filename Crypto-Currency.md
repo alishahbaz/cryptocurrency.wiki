@@ -1,5 +1,6 @@
 
-* Bitcoin uses cryptography.
-* The most famous use of cryptography is encryption but 
+* Bitcoin inside it uses cryptography.
+* The most famous primitive/characteristic of cryptography is encryption but you will be surprised to know bitcoin doesn't use encryption.
 
-cryptography >
+cryptography > Confidentiality
+
