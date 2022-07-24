@@ -29,13 +29,16 @@ Cryptography: has `two types of primitives `
         output = y
         hash = Hash function
         input = x , pre-image
-   a hash function is not secret, it's a publically defined algorithm.
+   
+Hash function is not secret, it's a publically defined algorithm.
    - MD4 MD5 -- not secure anymore  
    - SHA1 - is not secure anymore, flaws were found recently.
    - SHA2 - Secure > SHA256(bitcoin uses it) , SHA512
    - SHA3 - New 
    - RipeMD - 160 Bitcoin
-  a has function is deterministic
+  
+  
+Hash function is deterministic
    -
 
 
