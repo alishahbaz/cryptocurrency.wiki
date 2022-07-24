@@ -1,3 +1,3 @@
-Welcome to the Crypto_Bitcoin_Ether wiki!
-https://github.com/alishahbaz/cryptocurrency/wiki/Understanding-the-cryptocurrency
+Welcome to the cryptocurrency wiki!
+* [Understanding the cryptocurrency](https://github.com/alishahbaz/cryptocurrency/wiki/Understanding-the-cryptocurrency)
 
