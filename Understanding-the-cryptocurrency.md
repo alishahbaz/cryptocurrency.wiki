@@ -47,7 +47,17 @@ The hash function is deterministic
 Linux Application
    -  shasum -a 256 'filename' 
    -  hash output is represented in HEX
-   -  function only hash the content of the file, not the name of file.
+   -  function only hash the content of the file, not the name of the file.
+
+Properties
+   - Pre-Image resistance (given a d-bit output, its infeasible to find any input)
+   - Infeasible =!= impossible (too hard for a modern computer to compute the input) - a big number of possibilities to search.
+   - 30-bit message   = 2 power 30 = 1 second 
+   - 60-bit message   = 2 power 60 = 10 minute with big network of cluster computers
+   - 112-bit message NIST recommended = 2 power 112 = impossible/ infeasible for all computers for millions of years.
+   - NIST is a US body.
+   - Quantum computer doesn't offer much in terms of exhaustive search.
+   - 
 
 
 
