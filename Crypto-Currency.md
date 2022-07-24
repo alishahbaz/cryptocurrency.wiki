@@ -13,17 +13,14 @@ Cryptography: has `two types of primitives `
   same as when Alice sent it.
   Alice's computer didn't change it or maybe it's going across the internet so there's a bunch of routers or different middleboxes that 
   touch this data they have the potential to change the data and so Bob wants to know that this data was unmodified.
-  -
   In particular, it's not going to prevent the data from being modified but it will he'll be able to detect it.
-  so when he sees the data and it hasn't been modified he'll be able to know it and if it has been modified he will be able to detect that 
+  so when it sees the data and it hasn't been modified it be able to know it and if it has been modified it will be able to detect that 
   it's been modified.
+
   To make all of that work we have a bunch of integrity primitives there are `three major ones and two of them are the ones that are used by `
-  `Bitcoin` is so a building block it's not really integrity primitive in and of itself it's more of a building block but it's called a 
-  the hash function which is something that Bitcoin makes extensive use of the others what's called a digital signature so we're going to talk 
-  in detail about what these two primitives are and what exactly they're doing for you and there's also something just for your interest 
-  called a Mac it's kind of like a digital signature where the keys are arranged in a slightly different way
-  1. Hash function 
-  2. Digital Signature 
-  3. MAC
+  `Bitcoin` 
+   1. Hash function  - Used Extensively by Bitcoin
+   2. Digital Signature  
+   3. MAC
 
 
