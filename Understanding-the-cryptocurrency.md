@@ -17,8 +17,8 @@ Cryptography: has `two types of primitives `
   hasn't been modified it be able to know it and if it has been modified it will be able to detect that data has been modified.
   To make all of that work we have a bunch of integrity primitives there are `three major ones and two of them are the ones that are used by
   `Bitcoin` 
-   1. Hash function  - Used Extensively by Bitcoin
-   2. Digital Signature  
-   3. MAC
+   1. Hash function  - used extensively by bitcoin
+   2. Digital Signature  - used by bitcoin
+   3. MAC - doesn't use mac
 
 
