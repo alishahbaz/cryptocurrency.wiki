@@ -10,14 +10,12 @@ Cryptography: has `two types of primitives `
 
 > `Integrity` - (Used to make sure data is not modified/Provides assurances that data has not been modified)
   One example let's say Alice is transmitting a message to Bob, Bob receives the message Bob wants to know that this message is exactly the 
-  same as when Alice sent it.
-  Alice's computer didn't change it or maybe it's going across the internet so there's a bunch of routers or different middleboxes that 
-  touch this data they have the potential to change the data and so Bob wants to know that this data was unmodified.
-  In particular, it's not going to prevent the data from being modified but it will he'll be able to detect it.
-  so when it sees the data and it hasn't been modified it be able to know it and if it has been modified it will be able to detect that 
-  it's been modified.
-
-  To make all of that work we have a bunch of integrity primitives there are `three major ones and two of them are the ones that are used by `
+  same as when Alice sent it. Alice's computer didn't change it or maybe it's going across the internet so there's a bunch of routers or 
+  different middleboxes that touch this data they have the potential to change the data and so Bob wants to know that this data was 
+  unmodified.
+  In particular, it's not going to prevent the data from being modified but it will be able to detect it. so when it sees the data and it 
+  hasn't been modified it be able to know it and if it has been modified it will be able to detect that data has been modified.
+  To make all of that work we have a bunch of integrity primitives there are `three major ones and two of them are the ones that are used by
   `Bitcoin` 
    1. Hash function  - Used Extensively by Bitcoin
    2. Digital Signature  
