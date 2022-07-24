@@ -22,3 +22,6 @@ Cryptography: has `two types of primitives `
    3. MAC - doesn't use mac
 
 
+# HASH Function
+  It's an algorithm, it takes one input/data and produces an output called a fingerprint - a fingerprint is a unique string.
+
