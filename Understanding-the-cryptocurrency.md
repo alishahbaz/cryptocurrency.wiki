@@ -47,6 +47,7 @@ The hash function is deterministic
 Linux Application
    -  shasum -a 256 'filename' 
    -  hash output is represented in HEX
+   -  function only hash the content of the file, not the name of file.
 
 
 
