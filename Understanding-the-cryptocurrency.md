@@ -57,7 +57,16 @@ Properties
    - 112-bit message NIST recommended = 2 power 112 = impossible/ infeasible for all computers for millions of years.
    - NIST is a US body.
    - Quantum computer doesn't offer much in terms of exhaustive search.
-   - 
+   
+Pre-Image Resistance
+   - The hash function is one-way.
+     If you have input, you can get output but you can't get input if you have output. there is a possibility there will be more than one 
+     input that will produce the same output. when this happens it is called a collision
+   - for sha256, without a significant break this takes 2 power 256 messages. the number is a lot more than NIST 112.
+
+Collision Resistance
+  -  it should be hard to find the collision 
+
 
 
 
