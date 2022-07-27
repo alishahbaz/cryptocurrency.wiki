@@ -68,7 +68,7 @@ Collision Resistance
   -  it should be hard to find the collision 
 
 
-### 1. Digital Signature
+### 1. Digital Signatures
 
 
 
